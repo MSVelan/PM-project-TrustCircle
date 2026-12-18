@@ -1,6 +1,6 @@
 # TrustCircle
 
-**Nannies your neighbours trust.** A community-backed nanny training and placement service for working parents in India's gated communities, starting in Hyderabad.
+**Childcare you can trust.** A community-backed nanny training and placement service for working parents in India's gated communities, starting in Hyderabad.
 
 > A product management case study covering customer research, competitive strategy, a business model that changed on the evidence, a 31-screen prototype, a gated pilot plan and a risk and compliance review.
 >
@@ -341,8 +341,10 @@ The pilot is designed around the weakest rows: it tests willingness to pay, nann
 
 ## Team
 
-- **Muthiah Sivavelan S** · [LinkedIn](https://www.linkedin.com/in/muthiahsivavelan/)
 - **Sanjana V** · [LinkedIn](https://www.linkedin.com/in/sanjana-cse/)
 - **Pavan Kumar Ponnaganti** · [LinkedIn](https://www.linkedin.com/in/pavan-kumar-ponnaganti-b0a5b91bb/)
+- **Muthiah Sivavelan S** · [LinkedIn](https://www.linkedin.com/in/muthiahsivavelan/)
+- **Srivatsan Ramesh** · [LinkedIn](https://www.linkedin.com/in/srivatsanr/)
+- **Kavyanth Munagala** · [LinkedIn](https://www.linkedin.com/in/kavyanthm/)
 
 *Portfolio project. Figures marked as assumptions are estimates to be validated, not forecasts.*
